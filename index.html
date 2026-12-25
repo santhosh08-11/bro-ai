@@ -3,6 +3,8 @@
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BRO AI</title>
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#050505">
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 body{margin:0;height:100dvh;overflow:hidden;font-family:Inter,system-ui,-apple-system,Arial,sans-serif;color:#f5ead0;background:radial-gradient(700px 500px at 50% 42%,rgba(255,200,60,.18),transparent 65%),radial-gradient(500px 300px at 50% 115%,rgba(255,180,0,.10),transparent 60%),#050505}
@@ -660,6 +662,11 @@ function voice(){
     else{setState('');speak('சந்தோஷ், நீ பேசுனது கேக்கல.');}
   };
   try{r.start();}catch(e){setState('');broSay('Mic start aagala: '+e.message,false);}
+}
+</script>
+  <script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('./sw.js');
 }
 </script>
 </body>
